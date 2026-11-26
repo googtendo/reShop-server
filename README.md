@@ -1,2 +1,2 @@
 # reShop-server
-reShop's server, harvested from the vps.
+reShop's server, harvested from the vps and being reused
